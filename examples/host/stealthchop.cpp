@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file stealthchop.cpp
  * @brief StealthChop at low speed, SpreadCycle above a velocity threshold, with the automatic

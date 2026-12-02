@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file ramp_profile.cpp
  * @brief A six-point ramp from physical units: velocity in steps per second, acceleration in steps

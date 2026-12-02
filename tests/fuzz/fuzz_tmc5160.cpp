@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file fuzz_tmc5160.cpp
  * @brief Fuzz target: the driver over a bus whose behaviour the fuzzer controls.

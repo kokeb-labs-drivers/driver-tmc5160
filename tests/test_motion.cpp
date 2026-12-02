@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file test_motion.cpp
  * @brief The ramp generator, stops, switches, StallGuard stop, direct mode, encoder, microstep

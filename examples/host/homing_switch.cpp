@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file homing_switch.cpp
  * @brief Homing on a left reference switch: the driver gives the pieces, the application owns the

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file test_core.cpp
  * @brief The pure parts: register table, word builders, units, validation, current plans, advice

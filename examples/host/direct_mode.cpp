@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file direct_mode.cpp
  * @brief Direct mode: the coil currents are set from XTARGET, without the ramp generator.

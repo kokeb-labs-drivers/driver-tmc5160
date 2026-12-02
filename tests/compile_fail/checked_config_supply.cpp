@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file checked_config_supply.cpp
  * @brief Must NOT compile: a declared supply below 10 V is outside the datasheet range (page 120),

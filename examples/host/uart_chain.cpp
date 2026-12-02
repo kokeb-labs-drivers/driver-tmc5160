@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file uart_chain.cpp
  * @brief Two TMC5160 on one UART line: give each its address, then talk to each.

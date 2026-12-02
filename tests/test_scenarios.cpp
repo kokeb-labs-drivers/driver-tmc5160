@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file test_scenarios.cpp
  * @brief The same behaviour on both buses: one template per scenario, run on SPI and on UART (T170

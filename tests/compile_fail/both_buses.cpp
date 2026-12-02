@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file both_buses.cpp
  * @brief Must NOT compile: a port that is both an SPI and a UART port has no defined bus, so the

@@ -13,3 +13,12 @@ version bump (a minor bump before 1.0).
   StallGuard2, CoolStep, encoder, direct mode, diagnostics, guarded dangerous writes and a write-through shadow of the
   write-only registers.
 - A chip model, host tests, a fuzz target, eleven host examples and two ESP32 examples.
+- Declares its hardware level in `driver.yml` (`hardware.level: H0`, host model only) and in the README badge; nothing
+  in this driver is verified on a chip.
+
+### Changed
+
+- Takes driver-template #45: `tools/preflight.sh --container` also runs the ESP32 example builds and the MISRA scan, and
+  the host tests accept the GCC 10 floor.
+- Builds and passes its tests with the declared compiler floor, GCC 10 and Clang 13 (`language.compilers`), as the
+  weekly floor job checks.

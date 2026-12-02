@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file tmc5160_basic_example.cpp
  * @brief Start the TMC5160 from the menuconfig values, move back and forth, and log the position.

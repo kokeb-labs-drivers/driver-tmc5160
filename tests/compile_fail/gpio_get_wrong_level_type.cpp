@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file gpio_get_wrong_level_type.cpp
  * @brief Must NOT compile: a GpioGet hook that returns the level instead of filling it is rejected,
