@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file stallguard.cpp
  * @brief StallGuard2 and CoolStep: thresholds, stop on stall, and the explicit release.

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file tmc5160_uart_example.cpp
  * @brief The same start-up over the single wire UART: read the interface counter and run a velocity

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file homing_stall.cpp
  * @brief Sensorless homing against a hard stop with StallGuard2: run, stall, release, set zero.

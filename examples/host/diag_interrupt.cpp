@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file diag_interrupt.cpp
  * @brief DIAG0 as an error output: read the pin, then `Service()` to learn what happened and clear

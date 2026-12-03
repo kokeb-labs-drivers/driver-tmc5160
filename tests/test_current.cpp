@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file test_current.cpp
  * @brief Current limits, guards and acknowledgements, StealthChop tuning, chopper and power-stage

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file quickstart.cpp
  * @brief The TMC5160 driver on your PC: declare a motor, start the driver, move 20000 microsteps.

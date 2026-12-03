@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file mock_tmc5160.hpp
  * @brief A behavioural model of the TMC5160 / TMC5160A, written from the datasheet and independent

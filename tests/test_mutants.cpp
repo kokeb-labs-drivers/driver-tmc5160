@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file test_mutants.cpp
  * @brief Tests that pin behaviour a mutation of the driver would change: reply validity on UART,
@@ -8,6 +10,7 @@
 #include <bit>
 #include <cstdint>
 
+#include "bit_cast_compat.hpp"
 #include "fixture.hpp"
 
 using namespace tmc5160;
@@ -580,8 +583,8 @@ TEST_CASE("T232 the GCONF and CHOPCONF words pack every flag at its bit") {
 namespace {
 template <typename R>
 bool InsideDriver(const R& rig, const uint8_t* p) {
-  const auto base = std::bit_cast<std::uintptr_t>(&rig.drv);
-  const auto at = std::bit_cast<std::uintptr_t>(p);
+  const auto base = kb_test_compat::BitCast<std::uintptr_t>(&rig.drv);
+  const auto at = kb_test_compat::BitCast<std::uintptr_t>(p);
   return (at >= base) && (at < (base + sizeof(rig.drv)));
 }
 } // namespace

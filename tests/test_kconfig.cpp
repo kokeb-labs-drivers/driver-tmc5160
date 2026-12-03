@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file test_kconfig.cpp
  * @brief KconfigDefaults(): the empty configuration without Kconfig, and menuconfig values when

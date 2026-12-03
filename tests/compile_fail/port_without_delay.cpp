@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file port_without_delay.cpp
  * @brief Must NOT compile: a port without DelayUs fails at the first call that waits, with a

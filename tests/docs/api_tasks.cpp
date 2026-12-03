@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file api_tasks.cpp
  * @brief The API guide's task examples, compiled by the host build (never run).

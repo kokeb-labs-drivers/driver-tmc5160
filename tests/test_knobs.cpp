@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file test_knobs.cpp
  * @brief The ambiguities of the design note (A1 to A50): the driver run against both readings (T200

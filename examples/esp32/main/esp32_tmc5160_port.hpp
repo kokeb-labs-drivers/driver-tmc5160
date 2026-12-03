@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file esp32_tmc5160_port.hpp
  * @brief ESP-IDF ports for the TMC5160 driver: SPI (mode 3) and single-wire UART, both with GPIO

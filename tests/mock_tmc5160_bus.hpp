@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file mock_tmc5160_bus.hpp
  * @brief Mock ports over the chip model: SPI (one chip or a daisy chain) and UART (one or several

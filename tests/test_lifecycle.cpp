@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-tmc5160 authors
 /**
  * @file test_lifecycle.cpp
  * @brief Start-up, strap and version checks, reset detection, faults and stuck lines (T01 to T10).
