@@ -1,7 +1,7 @@
 /**
  * @file tmc5160_registers.hpp
  * @brief TMC5160 register map: addresses, access rules, reserved bits and reset values.
- * @copyright Copyright (c) 2026 The driver-tmc5160 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Datasheet chapter 6 (Rev. 1.18), pages 31 to 56. Addresses are seven bits. Most registers are

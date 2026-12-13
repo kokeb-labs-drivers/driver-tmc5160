@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-tmc5160 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file encoder.cpp
  * @brief An incremental encoder: scale from steps and counts per revolution, position read-out,

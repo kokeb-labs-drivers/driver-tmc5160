@@ -2,7 +2,7 @@
  * @file tmc5160_units.hpp
  * @brief Pure integer conversions between datasheet register units and physical units, and the
  * current plan that ties the coil current to the declared motor and sense resistor.
- * @copyright Copyright (c) 2026 The driver-tmc5160 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Every function is `constexpr`, integer only, allocates nothing and does no I/O. All times,

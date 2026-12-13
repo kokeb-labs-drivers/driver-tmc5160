@@ -2,7 +2,7 @@
  * @file tmc5160_types.hpp
  * @brief Public types of the TMC5160 driver: errors, `Result<T>`, configuration, validation and
  * advice.
- * @copyright Copyright (c) 2026 The driver-tmc5160 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Everything here is plain data with no platform dependency, so handlers, tests and tools can

@@ -1,7 +1,7 @@
 /**
  * @file tmc5160.hpp
  * @brief TMC5160 driver: the one header to include.
- * @copyright Copyright (c) 2026 The driver-tmc5160 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * `tmc5160::TMC5160<Port>` drives one TMC5160 or TMC5160A stepper motor controller and driver

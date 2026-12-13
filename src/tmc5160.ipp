@@ -1,7 +1,7 @@
 /**
  * @file tmc5160.ipp
  * @brief TMC5160 driver implementation, included by `tmc5160.hpp`.
- * @copyright Copyright (c) 2026 The driver-tmc5160 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * Section numbers and pages refer to the TMC5160 / TMC5160A datasheet, Rev. 1.18.
  */

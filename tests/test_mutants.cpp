@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-tmc5160 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_mutants.cpp
  * @brief Tests that pin behaviour a mutation of the driver would change: reply validity on UART,

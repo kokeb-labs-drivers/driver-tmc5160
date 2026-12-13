@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-tmc5160 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_bus.cpp
  * @brief SPI framing, daisy chain, UART framing, CRC, retries, recovery, node addressing and Verify

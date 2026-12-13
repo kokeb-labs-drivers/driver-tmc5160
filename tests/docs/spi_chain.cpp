@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-tmc5160 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file spi_chain.cpp
  * @brief The SPI daisy-chain example of the protocol page, compiled by the host build (never run).

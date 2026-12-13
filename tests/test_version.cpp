@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-tmc5160 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_version.cpp
  * @brief The version getters follow the generated tmc5160_version.h, so they cannot drift from

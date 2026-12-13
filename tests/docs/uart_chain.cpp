@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-tmc5160 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file uart_chain.cpp
  * @brief The UART addressing example of the protocol page, compiled by the host build (never run).
