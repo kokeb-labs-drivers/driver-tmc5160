@@ -12,7 +12,7 @@ description: "C++20 driver for the Trinamic TMC5160 and TMC5160A stepper motor c
 include_root: null
 org: "kokeb-labs-drivers"
 repo: "driver-tmc5160"
-author: "The driver-tmc5160 authors"
+author: "Kokeb Labs"
 license: "MIT"
 datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/TMC5160A_datasheet_rev1.18.pdf"
 platforms: [host, esp32]

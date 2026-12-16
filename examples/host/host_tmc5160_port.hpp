@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-tmc5160 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file host_tmc5160_port.hpp
  * @brief The host ports: the driver's bus hooks over a simulated TMC5160, so the examples run on

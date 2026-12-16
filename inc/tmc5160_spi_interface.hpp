@@ -3,7 +3,7 @@
  * @file tmc5160_spi_interface.hpp
  * @brief The SPI port of the TMC5160 driver: the CRTP base, the `SpiPort` concept and the bus
  * requirements.
- * @copyright Copyright (c) 2026 The driver-tmc5160 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * The driver never calls an SDK. It calls hooks on a class you derive from

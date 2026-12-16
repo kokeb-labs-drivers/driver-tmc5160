@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-tmc5160 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file fixture.hpp
  * @brief Shared helpers of the host tests: a valid configuration and a rig of port, chip and

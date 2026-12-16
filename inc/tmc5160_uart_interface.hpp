@@ -3,7 +3,7 @@
  * @file tmc5160_uart_interface.hpp
  * @brief The UART port of the TMC5160 driver: the CRTP base, the `UartPort` concept and the bus
  * requirements.
- * @copyright Copyright (c) 2026 The driver-tmc5160 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * The chip talks on one wire (SWP, optionally SWN for a differential line), 8N1, least significant

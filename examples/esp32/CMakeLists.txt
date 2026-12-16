@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-tmc5160 authors
+# Copyright (c) 2026 Kokeb Labs
 # =============================================================================
 # TMC5160 driver: ESP-IDF examples (ESP32-C6)
 # =============================================================================

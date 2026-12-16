@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-tmc5160 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file spi_chain.cpp
  * @brief Three TMC5160 in one SPI daisy chain: one driver object per chip, each knows its place.

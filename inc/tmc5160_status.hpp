@@ -2,7 +2,7 @@
  * @file tmc5160_status.hpp
  * @brief Decoded status registers of the TMC5160 and the pure decoders and encoders that build and
  * read register words.
- * @copyright Copyright (c) 2026 The driver-tmc5160 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Everything here is `constexpr` and free of I/O. The encoders turn a `Config` into the exact

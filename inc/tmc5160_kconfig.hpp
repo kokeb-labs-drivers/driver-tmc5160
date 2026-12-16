@@ -1,7 +1,7 @@
 /**
  * @file tmc5160_kconfig.hpp
  * @brief Optional ESP-IDF layer: a `Config` built from the `CONFIG_TMC5160_*` Kconfig options.
- * @copyright Copyright (c) 2026 The driver-tmc5160 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Include this header only where you want menuconfig to declare the motor and the power stage; the

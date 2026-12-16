@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-tmc5160 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_stops.cpp
  * @brief Tests that pin how the driver ends motion and when it energises again: a Stop after a
