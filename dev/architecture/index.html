@@ -76,7 +76,7 @@
 
 
     
-  <link rel="stylesheet" href="../assets/kokeb/kokeb.css">
+  <link rel="stylesheet" href="../assets/kokeb/kokeb.css"><link rel="stylesheet" href="../assets/kokeb/kb-learn.css">
 
     
       
@@ -993,7 +993,7 @@
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>Top to bottom, each arrow is a call. Your application calls one object, whose public calls are listed from the umbrella header in inc/. The core turns each call into register reads and writes and hands them to the port contract (the CRTP base in inc/*_interface.hpp), which forwards them, at compile time, to the hooks of the port class you write; your port moves the bytes on the bus. The notes on the right say which layers stay the same on every MCU and which one you write. A library without a port contract has only the first two layers.</p>
-<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/4e9736357f046a541e69ecac48181700068b5571/inc/tmc5160.hpp"><code>inc/tmc5160.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/4e9736357f046a541e69ecac48181700068b5571/inc/tmc5160_spi_interface.hpp"><code>inc/tmc5160_spi_interface.hpp</code></a> <code>SpiInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/4e9736357f046a541e69ecac48181700068b5571/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
+<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/01c15e86408ae12fba3a31c01080e13e907dba3a/inc/tmc5160.hpp"><code>inc/tmc5160.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/01c15e86408ae12fba3a31c01080e13e907dba3a/inc/tmc5160_spi_interface.hpp"><code>inc/tmc5160_spi_interface.hpp</code></a> <code>SpiInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/01c15e86408ae12fba3a31c01080e13e907dba3a/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
 </details>
 <h2 id="layers">Layers<a class="headerlink" href="#layers" title="Permanent link">&para;</a></h2>
 <table>
@@ -1007,27 +1007,27 @@
 <tbody>
 <tr>
 <td>Core</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/4e9736357f046a541e69ecac48181700068b5571/inc/tmc5160.hpp"><code>inc/tmc5160.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/4e9736357f046a541e69ecac48181700068b5571/src/tmc5160.ipp"><code>src/tmc5160.ipp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/01c15e86408ae12fba3a31c01080e13e907dba3a/inc/tmc5160.hpp"><code>inc/tmc5160.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/01c15e86408ae12fba3a31c01080e13e907dba3a/src/tmc5160.ipp"><code>src/tmc5160.ipp</code></a></td>
 <td>Lifecycle, guards, motion, status, framing of both buses, errors</td>
 </tr>
 <tr>
 <td>Types and registers</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/4e9736357f046a541e69ecac48181700068b5571/inc/tmc5160_types.hpp"><code>inc/tmc5160_types.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/4e9736357f046a541e69ecac48181700068b5571/inc/tmc5160_registers.hpp"><code>inc/tmc5160_registers.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/4e9736357f046a541e69ecac48181700068b5571/inc/tmc5160_status.hpp"><code>inc/tmc5160_status.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/01c15e86408ae12fba3a31c01080e13e907dba3a/inc/tmc5160_types.hpp"><code>inc/tmc5160_types.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/01c15e86408ae12fba3a31c01080e13e907dba3a/inc/tmc5160_registers.hpp"><code>inc/tmc5160_registers.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/01c15e86408ae12fba3a31c01080e13e907dba3a/inc/tmc5160_status.hpp"><code>inc/tmc5160_status.hpp</code></a></td>
 <td><code>Error</code>, <code>Result&lt;T&gt;</code>, <code>Config</code> and its parts; the register table; decoded status</td>
 </tr>
 <tr>
 <td>Units</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/4e9736357f046a541e69ecac48181700068b5571/inc/tmc5160_units.hpp"><code>inc/tmc5160_units.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/01c15e86408ae12fba3a31c01080e13e907dba3a/inc/tmc5160_units.hpp"><code>inc/tmc5160_units.hpp</code></a></td>
 <td>Pure integer helpers: the current plan, ramp conversions, the encoder scale</td>
 </tr>
 <tr>
 <td>Helpers</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/4e9736357f046a541e69ecac48181700068b5571/inc/tmc5160_detail.hpp"><code>inc/tmc5160_detail.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/01c15e86408ae12fba3a31c01080e13e907dba3a/inc/tmc5160_detail.hpp"><code>inc/tmc5160_detail.hpp</code></a></td>
 <td>Typed integer literals, the exact hook probes, CRC-8, field packing</td>
 </tr>
 <tr>
 <td>Port contracts</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/4e9736357f046a541e69ecac48181700068b5571/inc/tmc5160_spi_interface.hpp"><code>inc/tmc5160_spi_interface.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/4e9736357f046a541e69ecac48181700068b5571/inc/tmc5160_uart_interface.hpp"><code>inc/tmc5160_uart_interface.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/01c15e86408ae12fba3a31c01080e13e907dba3a/inc/tmc5160_spi_interface.hpp"><code>inc/tmc5160_spi_interface.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/01c15e86408ae12fba3a31c01080e13e907dba3a/inc/tmc5160_uart_interface.hpp"><code>inc/tmc5160_uart_interface.hpp</code></a></td>
 <td>The CRTP bases, the concepts, the bus requirements</td>
 </tr>
 <tr>
@@ -1037,7 +1037,7 @@
 </tr>
 <tr>
 <td>Kconfig layer</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/4e9736357f046a541e69ecac48181700068b5571/inc/tmc5160_kconfig.hpp"><code>inc/tmc5160_kconfig.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/01c15e86408ae12fba3a31c01080e13e907dba3a/inc/tmc5160_kconfig.hpp"><code>inc/tmc5160_kconfig.hpp</code></a></td>
 <td>Optional: a <code>Config</code> from ESP-IDF menuconfig</td>
 </tr>
 </tbody>
@@ -1053,6 +1053,27 @@
 <p>Participants, left to right: Your code, TMC5160<Port> and Your port. The steps run from top to bottom. Your code sends SetCurrent(800, 240) to TMC5160<Port>. A note over TMC5160<Port> says: PlanCurrent: ceiling, sense bound, scaler. TMC5160<Port> sends Transfer(write GLOBALSCALER) to Your port. Your port returns true, status byte to TMC5160<Port>. A note over TMC5160<Port> says: reset flag? return UnexpectedReset. TMC5160<Port> sends Transfer(write IHOLD_IRUN) to Your port. Your port returns true, status byte to TMC5160<Port>. TMC5160<Port> returns Result<CurrentPlan> to Your code.</p>
 <p>Drawn from: <a href="../model/one-call-through-the-layers.seq.yml"><code>docs/model/one-call-through-the-layers.seq.yml</code></a>.</p>
 </details>
+<details class="kb-figure-steps">
+<summary>Step through this figure</summary>
+<div class="kb-walk">
+<ol class="kb-stack" id="kb-seq-one-call-through-the-layers-1" aria-label="Participants of the figure">
+<li data-layer="app"><span><b>Your code</b></span></li>
+<li data-layer="core"><span><b>TMC5160&lt;Port&gt;</b></span></li>
+<li data-layer="port"><span><b>Your port</b></span></li>
+</ol>
+<div class="kb-tour" data-stack="kb-seq-one-call-through-the-layers-1">
+<div class="kb-tour__step" data-layer="app core"><p><strong>Your code</strong> calls <strong>TMC5160&lt;Port&gt;</strong>: <code>SetCurrent(800, 240)</code></p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>TMC5160&lt;Port&gt;</strong> and <strong>Your port</strong>: PlanCurrent: ceiling, sense bound, scaler</p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>TMC5160&lt;Port&gt;</strong> calls <strong>Your port</strong>: <code>Transfer(write GLOBALSCALER)</code></p></div>
+<div class="kb-tour__step" data-layer="port core"><p><strong>Your port</strong> answers <strong>TMC5160&lt;Port&gt;</strong> with <code>true, status byte</code></p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>TMC5160&lt;Port&gt;</strong> and <strong>Your port</strong>: reset flag? return UnexpectedReset</p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>TMC5160&lt;Port&gt;</strong> calls <strong>Your port</strong>: <code>Transfer(write IHOLD_IRUN)</code></p></div>
+<div class="kb-tour__step" data-layer="port core"><p><strong>Your port</strong> answers <strong>TMC5160&lt;Port&gt;</strong> with <code>true, status byte</code></p></div>
+<div class="kb-tour__step" data-layer="core app"><p><strong>TMC5160&lt;Port&gt;</strong> answers <strong>Your code</strong> with <code>Result&lt;CurrentPlan&gt;</code></p></div>
+</div>
+</div>
+</details>
+
 <h2 id="design-choices">Design choices<a class="headerlink" href="#design-choices" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>CRTP, not virtual functions.</strong> The port is a template parameter constrained by the <code>SpiPort</code> or <code>UartPort</code> concept,
@@ -1081,23 +1102,23 @@
 <tbody>
 <tr>
 <td>The public API</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/4e9736357f046a541e69ecac48181700068b5571/inc/tmc5160.hpp"><code>inc/tmc5160.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/01c15e86408ae12fba3a31c01080e13e907dba3a/inc/tmc5160.hpp"><code>inc/tmc5160.hpp</code></a></td>
 </tr>
 <tr>
 <td>How a call is implemented</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/4e9736357f046a541e69ecac48181700068b5571/src/tmc5160.ipp"><code>src/tmc5160.ipp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/01c15e86408ae12fba3a31c01080e13e907dba3a/src/tmc5160.ipp"><code>src/tmc5160.ipp</code></a></td>
 </tr>
 <tr>
 <td>Register addresses and bits</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/4e9736357f046a541e69ecac48181700068b5571/inc/tmc5160_registers.hpp"><code>inc/tmc5160_registers.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/01c15e86408ae12fba3a31c01080e13e907dba3a/inc/tmc5160_registers.hpp"><code>inc/tmc5160_registers.hpp</code></a></td>
 </tr>
 <tr>
 <td>The current arithmetic</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/4e9736357f046a541e69ecac48181700068b5571/inc/tmc5160_units.hpp"><code>inc/tmc5160_units.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/01c15e86408ae12fba3a31c01080e13e907dba3a/inc/tmc5160_units.hpp"><code>inc/tmc5160_units.hpp</code></a></td>
 </tr>
 <tr>
 <td>The port contracts</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/4e9736357f046a541e69ecac48181700068b5571/inc/tmc5160_spi_interface.hpp"><code>inc/tmc5160_spi_interface.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/4e9736357f046a541e69ecac48181700068b5571/inc/tmc5160_uart_interface.hpp"><code>inc/tmc5160_uart_interface.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/01c15e86408ae12fba3a31c01080e13e907dba3a/inc/tmc5160_spi_interface.hpp"><code>inc/tmc5160_spi_interface.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-tmc5160/blob/01c15e86408ae12fba3a31c01080e13e907dba3a/inc/tmc5160_uart_interface.hpp"><code>inc/tmc5160_uart_interface.hpp</code></a></td>
 </tr>
 </tbody>
 </table>
@@ -1224,7 +1245,7 @@
   
       <script src="../assets/javascripts/bundle.c21346df.min.js"></script>
       
-    <script>
+    <script defer src="../assets/kokeb/kb-learn.js"></script><script>
     (function () {
       function fix() {
         var buttons = document.querySelectorAll(".md-version__current");
