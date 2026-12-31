@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="743" viewBox="0 0 640 743" role="img" aria-labelledby="uart-timing-title uart-timing-desc" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" class="fk">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="743" viewBox="0 0 640 743" role="img" aria-labelledby="uart-timing-title uart-timing-desc" font-family="'IBM Plex Sans', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" class="fk">
 <title id="uart-timing-title">UART single wire bytes</title>
 <desc id="uart-timing-desc">UART timing of the TMC5160 on its single wire SWP: the first byte carries the sync nibble the chip measures its baud rate from, and the start bits of two bytes must follow within the pause the datasheet allows.</desc>
 <style>
-.fk{--fk-blue-strong:#2563EB;--fk-blue-text:#1E429F;--fk-blue-tint:#EAF2FF;--fk-brand-text:#7A360E;--fk-canvas:#FFFFFF;--fk-frame:#E2E7EE;--fk-hair:#E2E7EE;--fk-ink:#0E1726;--fk-ink2:#2B3442;--fk-muted:#566070;--fk-paper:#F5F7FA;--fk-rail:#7C8798;--fk-slate-soft:#CBD5E1;--fk-slate-strong:#64748B;--fk-slate-text:#334155;--fk-slate-tint:#F1F4F8;}
-@media (prefers-color-scheme:dark){.fk{--fk-blue-strong:#60A5FA;--fk-blue-text:#BFDBFE;--fk-blue-tint:#13233A;--fk-brand-text:#F8D27A;--fk-canvas:#0E131A;--fk-frame:#283241;--fk-hair:#252F3C;--fk-ink:#E8EDF3;--fk-ink2:#D2DAE4;--fk-muted:#9AA6B5;--fk-paper:#18202B;--fk-rail:#6C7889;--fk-slate-soft:#3A4656;--fk-slate-strong:#94A3B8;--fk-slate-text:#E2E8F0;--fk-slate-tint:#1B232E;}}
-:root[data-theme="dark"] .fk,[data-md-color-scheme="slate"] .fk{--fk-blue-strong:#60A5FA;--fk-blue-text:#BFDBFE;--fk-blue-tint:#13233A;--fk-brand-text:#F8D27A;--fk-canvas:#0E131A;--fk-frame:#283241;--fk-hair:#252F3C;--fk-ink:#E8EDF3;--fk-ink2:#D2DAE4;--fk-muted:#9AA6B5;--fk-paper:#18202B;--fk-rail:#6C7889;--fk-slate-soft:#3A4656;--fk-slate-strong:#94A3B8;--fk-slate-text:#E2E8F0;--fk-slate-tint:#1B232E;}
-:root[data-theme="light"] .fk,[data-md-color-scheme="default"] .fk{--fk-blue-strong:#2563EB;--fk-blue-text:#1E429F;--fk-blue-tint:#EAF2FF;--fk-brand-text:#7A360E;--fk-canvas:#FFFFFF;--fk-frame:#E2E7EE;--fk-hair:#E2E7EE;--fk-ink:#0E1726;--fk-ink2:#2B3442;--fk-muted:#566070;--fk-paper:#F5F7FA;--fk-rail:#7C8798;--fk-slate-soft:#CBD5E1;--fk-slate-strong:#64748B;--fk-slate-text:#334155;--fk-slate-tint:#F1F4F8;}
+.fk{--fk-blue-strong:#1C5FD6;--fk-blue-text:#1D4A9E;--fk-blue-tint:#EAF1FD;--fk-brand-text:#5A420D;--fk-canvas:#FFFFFF;--fk-frame:#D6D5D1;--fk-hair:#D6D5D1;--fk-ink:#0B0B0C;--fk-ink2:#33332F;--fk-muted:#4D4C4A;--fk-paper:#F7F6F2;--fk-rail:#6A6967;--fk-slate-soft:#CFCEC9;--fk-slate-strong:#6A6967;--fk-slate-text:#33332F;--fk-slate-tint:#F2F1EC;}
+@media (prefers-color-scheme:dark){.fk{--fk-blue-strong:#7CB4F0;--fk-blue-text:#C9DFF9;--fk-blue-tint:#14253A;--fk-brand-text:#F0CB6E;--fk-canvas:#0B0B0C;--fk-frame:#33332F;--fk-hair:#33332F;--fk-ink:#F7F6F2;--fk-ink2:#D6D5D1;--fk-muted:#B4B3AF;--fk-paper:#1A1A19;--fk-rail:#8D8C89;--fk-slate-soft:#4D4C4A;--fk-slate-strong:#8D8C89;--fk-slate-text:#D6D5D1;--fk-slate-tint:#232321;}}
+:root[data-theme="dark"] .fk,[data-md-color-scheme="slate"] .fk{--fk-blue-strong:#7CB4F0;--fk-blue-text:#C9DFF9;--fk-blue-tint:#14253A;--fk-brand-text:#F0CB6E;--fk-canvas:#0B0B0C;--fk-frame:#33332F;--fk-hair:#33332F;--fk-ink:#F7F6F2;--fk-ink2:#D6D5D1;--fk-muted:#B4B3AF;--fk-paper:#1A1A19;--fk-rail:#8D8C89;--fk-slate-soft:#4D4C4A;--fk-slate-strong:#8D8C89;--fk-slate-text:#D6D5D1;--fk-slate-tint:#232321;}
+:root[data-theme="light"] .fk,[data-md-color-scheme="default"] .fk{--fk-blue-strong:#1C5FD6;--fk-blue-text:#1D4A9E;--fk-blue-tint:#EAF1FD;--fk-brand-text:#5A420D;--fk-canvas:#FFFFFF;--fk-frame:#D6D5D1;--fk-hair:#D6D5D1;--fk-ink:#0B0B0C;--fk-ink2:#33332F;--fk-muted:#4D4C4A;--fk-paper:#F7F6F2;--fk-rail:#6A6967;--fk-slate-soft:#CFCEC9;--fk-slate-strong:#6A6967;--fk-slate-text:#33332F;--fk-slate-tint:#F2F1EC;}
 .fk-f-blue-strong{fill:var(--fk-blue-strong)}.fk-s-blue-strong{stroke:var(--fk-blue-strong)}
 .fk-f-blue-text{fill:var(--fk-blue-text)}.fk-s-blue-text{stroke:var(--fk-blue-text)}
 .fk-f-blue-tint{fill:var(--fk-blue-tint)}.fk-s-blue-tint{stroke:var(--fk-blue-tint)}
@@ -97,19 +97,19 @@
 <text x="283.8" y="207.9" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-slate-text">reserved</text>
 <text x="345" y="175.8" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-slate-text">stop</text>
 <text x="479.6" y="207.9" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-slate-text">node address byte</text>
-<text x="32" y="256.2" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">SWP</text>
+<text x="32" y="256.2" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">SWP</text>
 <text x="479.6" y="255.9" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-blue-text">NODEADDR</text>
 <text x="234.9" y="286.1" font-size="14" font-weight="700" text-anchor="middle" class="fk-f-ink">tPAUSE</text>
 <text x="32" y="333.5" font-size="17" font-weight="700" class="fk-f-ink">Timing values</text>
-<text x="32" y="369.9" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">baud</text>
+<text x="32" y="369.9" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">baud</text>
 <text x="608" y="369.9" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 9000 · max fCLK / 16 bit/s</text>
 <text x="32" y="390.1" font-size="15" class="fk-f-ink2">Baud rate (minimum assuming a 20 MHz clock)</text>
 <text x="32" y="410.3" font-size="14" class="fk-f-muted">Datasheet 5 UART Single Wire Interface, p. 26</text>
-<text x="32" y="442.8" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tPAUSE</text>
+<text x="32" y="442.8" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tPAUSE</text>
 <text x="608" y="442.8" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">max 63 bit times</text>
 <text x="32" y="463" font-size="15" class="fk-f-ink2">Start bit to the next start bit within a datagram (longer resets the link)</text>
 <text x="32" y="483.1" font-size="14" class="fk-f-muted">Datasheet 5 UART Single Wire Interface, p. 26</text>
-<text x="32" y="515.6" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tIDLE</text>
+<text x="32" y="515.6" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">tIDLE</text>
 <text x="608" y="515.6" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 12 bit times</text>
 <text x="32" y="535.9" font-size="15" class="fk-f-ink2">Bus idle time before a new datagram after a reset or an error</text>
 <text x="32" y="556" font-size="14" class="fk-f-muted">Datasheet 5 UART Single Wire Interface, p. 26</text>
