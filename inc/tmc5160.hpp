@@ -41,35 +41,39 @@ namespace detail {
 
 /// The port declares something called `GpioSet`.
 template <typename Port>
-concept DeclaresGpioSet =
-    requires(Port& port) { port.GpioSet(CtrlPin::DrvEnn, GpioSignal::ACTIVE); };
+concept DeclaresGpioSet = requires { &Port::GpioSet; } || requires(Port& port) {
+  port.GpioSet(CtrlPin::DrvEnn, GpioSignal::ACTIVE);
+};
 /// The port drives control pins: `bool GpioSet(CtrlPin, GpioSignal) noexcept`.
 template <typename Port>
 concept HasGpioSet =
     requires { ExactHook<Port, bool(CtrlPin, GpioSignal) noexcept>::Take(&Port::GpioSet); };
 /// The port declares something called `GpioGet`.
 template <typename Port>
-concept DeclaresGpioGet =
-    requires(Port& port, bool& level) { port.GpioGet(InputPin::Diag0, level); };
+concept DeclaresGpioGet = requires { &Port::GpioGet; } || requires(Port& port, bool& level) {
+  port.GpioGet(InputPin::Diag0, level);
+};
 /// The port reads pins: `bool GpioGet(InputPin, bool&) noexcept`.
 template <typename Port>
 concept HasGpioGet =
     requires { ExactHook<Port, bool(InputPin, bool&) noexcept>::Take(&Port::GpioGet); };
 /// The port declares something called `DelayUs`.
 template <typename Port>
-concept DeclaresDelayUs = requires(Port& port) { port.DelayUs(1_u32); };
+concept DeclaresDelayUs =
+    requires { &Port::DelayUs; } || requires(Port& port) { port.DelayUs(1_u32); };
 /// The port waits: `void DelayUs(uint32_t us) noexcept`.
 template <typename Port>
 concept HasDelayUs = requires { ExactHook<Port, void(uint32_t) noexcept>::Take(&Port::DelayUs); };
 /// The port declares something called `SckHz`.
 template <typename Port>
-concept DeclaresSckHz = requires(const Port& port) { port.SckHz(); };
+concept DeclaresSckHz = requires { &Port::SckHz; } || requires(const Port& port) { port.SckHz(); };
 /// The port reports its SPI clock: `uint32_t SckHz() const noexcept`.
 template <typename Port>
 concept HasSckHz = requires { ExactHook<Port, uint32_t() noexcept>::Take(&Port::SckHz); };
 /// The port declares something called `Log`.
 template <typename Port>
-concept DeclaresLog = requires(Port& port) { port.Log(LogLevel::Info, ""); };
+concept DeclaresLog =
+    requires { &Port::Log; } || requires(Port& port) { port.Log(LogLevel::Info, ""); };
 /// The port takes log lines: `void Log(LogLevel, const char* message) noexcept`.
 template <typename Port>
 concept HasLog =
