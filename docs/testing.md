@@ -37,6 +37,7 @@ ctest --test-dir build --output-on-failure
 | [`tests/test_current.cpp`](../tests/test_current.cpp) | The current plan, the ceiling, the sense-resistor bound, the write order of `SetCurrent()` |
 | [`tests/test_motion.cpp`](../tests/test_motion.cpp) | The ramp registers, moves, stops, switches, homing primitives, StealthChop sequencing, StallGuard2, CoolStep, DcStep, encoder, direct mode |
 | [`tests/test_core.cpp`](../tests/test_core.cpp) | `Validate()` as a mutation table of invalid and valid configurations, the units, the microstep table, the registers |
+| [`tests/test_fields.cpp`](../tests/test_fields.cpp) | The register table against the register census of `coverage.md`, each status bit, each field of the word builders, the first and last value `Validate()` accepts |
 | [`tests/test_stops.cpp`](../tests/test_stops.cpp) | How motion ends and when the bridge may be energised again: the stop after a failed start-up, the switch-off ramp stop, the TZEROWAIT pause, and the read order of the standstill check against a chip that runs on while each transfer is on the line (`Wire::xfer_us`) |
 | [`tests/test_scenarios.cpp`](../tests/test_scenarios.cpp) | Whole sessions over both buses: start-up, motion, fault, brown-out, recovery |
 | [`tests/test_knobs.cpp`](../tests/test_knobs.cpp) | One test per ambiguity knob ([Ambiguities](ambiguities.md)) |
