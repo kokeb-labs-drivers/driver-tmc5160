@@ -1252,6 +1252,8 @@ affected API.</p>
 </ul>
 <h3 id="added">Added<a class="headerlink" href="#added" title="Permanent link">&para;</a></h3>
 <ul>
+<li>Tests of the register bit positions, the configuration defaults and limits, the advice thresholds and the unit
+  conversions. CI now fails when fewer than 80 % of the mutants of <code>inc/</code> and <code>src/</code> are killed.</li>
 <li>TMC5160 and TMC5160A driver over SPI (including daisy chains), UART (single wire, several nodes) and STEP/DIR:
   lifecycle, current limited by the declared motor and sense resistor, ramp generator, StealthChop, SpreadCycle,
   StallGuard2, CoolStep, encoder, direct mode, diagnostics, guarded dangerous writes and a write-through shadow of the
