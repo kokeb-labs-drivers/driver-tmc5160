@@ -14,6 +14,8 @@ version bump (a minor bump before 1.0).
 
 ### Added
 
+- Tests of the register bit positions, the configuration defaults and limits, the advice thresholds and the unit
+  conversions. CI now fails when fewer than 80 % of the mutants of `inc/` and `src/` are killed.
 - TMC5160 and TMC5160A driver over SPI (including daisy chains), UART (single wire, several nodes) and STEP/DIR:
   lifecycle, current limited by the declared motor and sense resistor, ramp generator, StealthChop, SpreadCycle,
   StallGuard2, CoolStep, encoder, direct mode, diagnostics, guarded dangerous writes and a write-through shadow of the

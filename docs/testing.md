@@ -38,6 +38,8 @@ ctest --test-dir build --output-on-failure
 | [`tests/test_motion.cpp`](../tests/test_motion.cpp) | The ramp registers, moves, stops, switches, homing primitives, StealthChop sequencing, StallGuard2, CoolStep, DcStep, encoder, direct mode |
 | [`tests/test_core.cpp`](../tests/test_core.cpp) | `Validate()` as a mutation table of invalid and valid configurations, the units, the microstep table, the registers |
 | [`tests/test_fields.cpp`](../tests/test_fields.cpp) | The register table against the register census of `coverage.md`, each status bit, each field of the word builders, the first and last value `Validate()` accepts |
+| [`tests/test_config_limits.cpp`](../tests/test_config_limits.cpp) | Enumerator values, configuration defaults, the first refused value past each limit, advice thresholds and unit conversions computed by hand |
+| [`tests/test_register_bits.cpp`](../tests/test_register_bits.cpp) | Each named register bit and field against its datasheet position |
 | [`tests/test_stops.cpp`](../tests/test_stops.cpp) | How motion ends and when the bridge may be energised again: the stop after a failed start-up, the switch-off ramp stop, the TZEROWAIT pause, and the read order of the standstill check against a chip that runs on while each transfer is on the line (`Wire::xfer_us`) |
 | [`tests/test_scenarios.cpp`](../tests/test_scenarios.cpp) | Whole sessions over both buses: start-up, motion, fault, brown-out, recovery |
 | [`tests/test_knobs.cpp`](../tests/test_knobs.cpp) | One test per ambiguity knob ([Ambiguities](ambiguities.md)) |
@@ -94,6 +96,13 @@ The same file also builds without libFuzzer, and CTest replays every input in
 (`tmc5160_fuzz_tmc5160_corpus`): the seeds, and every input that ever broke a promise (name it `regress-*`), so a fixed
 bug stays fixed. The fuzzer found three real hazards during development (a brown-out followed by `Enable()`, lost UART
 writes, and a failure between the two current writes); each is now a test.
+
+## Mutation score
+
+CI runs `ci-tools` mutation testing over `inc/` and `src/` with `tmc5160_host_tests` and fails below 80 % of the scored
+mutants (`.github/workflows/ci-mutation.yml`): changed lines on a pull request, everything on `main` and tags. At the time
+the gate was set the score was about 87 %. The survivors have not all been read: none is claimed equivalent, and there is
+no equivalents file.
 
 ## Mutation check
 

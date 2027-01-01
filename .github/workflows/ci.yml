@@ -60,7 +60,7 @@ jobs:
           fi
           skippable=""
           if [ "$code" = false ]; then
-            skippable="host-tests quality cross misra lint"
+            skippable="host-tests quality cross misra lint mutation"
             skippable="$skippable esp32"
           fi
           { echo "code=$code"; echo "skippable=$skippable"; } >> "$GITHUB_OUTPUT"
@@ -120,6 +120,14 @@ jobs:
       contents: read
       pull-requests: write
 
+  mutation:
+    name: Mutation
+    needs: changes
+    if: needs.changes.outputs.code == 'true'
+    uses: ./.github/workflows/ci-mutation.yml
+    permissions:
+      contents: read
+
   # DCO (pull requests; elsewhere it passes with nothing to check), the org standard, Markdown and YAML lint, the
   # handbook rules, template drift (warns only) and cppcheck: steps of one job, billed as one.
   checks:
@@ -143,6 +151,7 @@ jobs:
       - changes
       - host-tests
       - quality
+      - mutation
       - cross
       - esp32
       - docs
