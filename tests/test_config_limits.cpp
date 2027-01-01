@@ -129,7 +129,9 @@ TEST_CASE("the first value past each configuration limit is refused") {
   CHECK(!Accepts([&](Config& c) { dc(c), c.dcstep.vdcmin = 256, c.dcstep.dc_time = 1024; }));
   // DC_TIME above tBLANK of each TBL code (16, 24, 36, 54 clocks).
   constexpr std::array<std::pair<int, int>, 4> kBlankClocks{{{0, 16}, {1, 24}, {2, 36}, {3, 54}}};
-  for (const auto& [tbl, blank] : kBlankClocks) {
+  for (const auto& entry : kBlankClocks) {
+    const int tbl = entry.first;
+    const int blank = entry.second;
     const auto at = [&](int time) {
       return Accepts([&](Config& c) {
         dc(c);
